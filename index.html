@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faizan Templates — Digital Templates & Resources</title>
+<meta name="description" content="Premium digital templates for Instagram, YouTube, business, restaurants, presentations, resumes and social media. Customize online and download PNG. Founder & Owner: Faizan Hashmi.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230b3d2e'/%3E%3Cpath d='M28 72V28h42v10H40v9h24v10H40v15z' fill='%23f5c542'/%3E%3Ccircle cx='74' cy='70' r='9' fill='%2322c55e'/%3E%3C/svg%3E">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--green:#0b3d2e;--green2:#0f6b4a;--gold:#f5c542;--bg:#f6f7f4;--card:#fff;--ink:#14201a;--muted:#5b6b62;--line:#e3e8e1;--radius:18px}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1220px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(246,247,244,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-mark{width:46px;height:46px;border-radius:13px;background:linear-gradient(135deg,var(--green),var(--green2));display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:22px;box-shadow:0 8px 20px rgba(11,61,46,.25)}
+.logo b{font-size:20px;letter-spacing:-.02em}.logo b span{color:var(--green2)}
+.logo small{display:block;color:var(--muted);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.navlinks{display:flex;gap:24px;font-weight:600;font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font-size:15px;transition:.2s}
+.btn:hover{background:var(--green2);transform:translateY(-1px)}
+.btn.gold{background:var(--gold);color:#231a00}
+.btn.ghost{background:#fff;color:var(--green);border:1px solid var(--line)}
+.hero{background:radial-gradient(900px 500px at 85% -10%,#1a7a55 0,transparent 60%),linear-gradient(135deg,#072a20,var(--green) 55%,#0d5c40);color:#fff;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;padding:72px 0 64px;align-items:center}
+.badge{display:inline-flex;gap:8px;background:rgba(245,197,66,.16);color:var(--gold);border:1px solid rgba(245,197,66,.45);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:700}
+.hero h1{font-size:clamp(38px,5.4vw,64px);line-height:1.05;letter-spacing:-.03em;margin:20px 0 16px}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero p{color:#cfe3d8;font-size:18px;line-height:1.65;max-width:560px}
+.hero-cta{display:flex;gap:14px;margin:30px 0 34px;flex-wrap:wrap}
+.stats{display:flex;gap:34px;flex-wrap:wrap}
+.stats b{font-size:26px;display:block}.stats span{color:#a9c6b6;font-size:13px}
+.hero-art{position:relative;min-height:380px}
+.float-card{position:absolute;border-radius:16px;box-shadow:0 24px 50px rgba(0,0,0,.35);overflow:hidden;background:#fff}
+.float-card canvas{display:block;width:100%;height:100%}
+.fc1{width:250px;height:250px;right:150px;top:0;transform:rotate(-5deg)}
+.fc2{width:300px;height:169px;right:0;top:120px;transform:rotate(4deg)}
+.fc3{width:210px;height:297px;right:210px;top:190px;transform:rotate(3deg)}
+.owner-strip{background:#fff;border-bottom:1px solid var(--line)}
+.owner-strip .wrap{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;gap:14px;flex-wrap:wrap}
+.owner-strip b{font-size:17px}.owner-strip b span{color:#b8860b;font-style:italic}
+.owner-strip small{color:var(--muted);display:block}
+section{padding:70px 0}
+.sec-head{max-width:680px;margin-bottom:34px}
+.sec-head h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.02em;margin-bottom:10px}
+.sec-head p{color:var(--muted);font-size:17px;line-height:1.6}
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 18px;cursor:pointer;transition:.2s;text-align:left;font:inherit}
+.cat:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(11,61,46,.12);border-color:#bcd8c9}
+.cat .ic{font-size:32px;display:block;margin-bottom:12px}
+.cat b{display:block;font-size:16px;margin-bottom:4px}.cat span{color:var(--muted);font-size:13px}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:26px}
+.search{flex:1;min-width:230px;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:13px 20px}
+.search input{border:0;outline:0;font-size:16px;width:100%;background:transparent;font:inherit}
+.chips{display:flex;gap:9px;flex-wrap:wrap}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:600;cursor:pointer;font:inherit;font-size:14px}
+.chip.active{background:var(--green);color:#fff;border-color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:22px}
+.tpl{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.2s}
+.tpl:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(11,61,46,.14)}
+.tpl .prev{background:#eef1ec;display:grid;place-items:center;padding:16px;min-height:210px}
+.tpl canvas{max-width:100%;max-height:240px;border-radius:8px;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.tpl .meta{padding:16px 18px 18px}
+.tpl h3{font-size:17px;margin-bottom:5px}
+.tpl .sub{color:var(--muted);font-size:13px;display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.price{font-weight:800;color:var(--green2)}.price.prem{color:#b8860b}
+.tpl .btn{width:100%;justify-content:center;padding:11px}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:50px;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+.how{background:var(--green);color:#fff}
+.how .sec-head p{color:#bcd8c9}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:28px}
+.step .n{width:44px;height:44px;border-radius:50%;background:var(--gold);color:#231a00;font-weight:900;display:grid;place-items:center;font-size:19px;margin-bottom:16px}
+.step h3{margin-bottom:8px}.step p{color:#cfe3d8;line-height:1.6;font-size:15px}
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+.plan{background:#fff;border:1px solid var(--line);border-radius:22px;padding:34px}
+.plan.featured{border:2px solid var(--gold);box-shadow:0 24px 50px rgba(245,197,66,.22);position:relative}
+.plan .tag{position:absolute;top:-14px;right:24px;background:var(--gold);color:#231a00;font-weight:800;font-size:12px;padding:6px 14px;border-radius:999px}
+.plan h3{font-size:20px;margin-bottom:8px}
+.plan .amount{font-size:42px;font-weight:900;letter-spacing:-.02em;margin:12px 0}
+.plan .amount small{font-size:15px;color:var(--muted);font-weight:600}
+.plan ul{list-style:none;margin:18px 0 24px}
+.plan li{padding:7px 0;color:#33443a}.plan li::before{content:"✓ ";color:var(--green2);font-weight:900}
+.plan .btn{width:100%;justify-content:center}
+.note{background:#fff8e1;border:1px solid #f0d98c;border-radius:14px;padding:16px 20px;margin-top:24px;color:#6b5510;line-height:1.6}
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center}
+.avatar{width:130px;height:130px;border-radius:32px;background:linear-gradient(135deg,var(--green),var(--green2));display:grid;place-items:center;color:var(--gold);font-size:48px;font-weight:900;box-shadow:0 20px 40px rgba(11,61,46,.25)}
+.about h2{font-size:34px;margin-bottom:6px}.about h2 span{color:#b8860b;font-style:italic}
+.about .role{color:var(--green2);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:13px;margin-bottom:14px}
+.about p{color:var(--muted);line-height:1.7;font-size:17px;max-width:760px}
+footer{background:#072a20;color:#cfe3d8;padding:56px 0 30px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;margin-bottom:38px}
+footer h4{color:#fff;margin-bottom:14px}
+footer li{list-style:none;padding:5px 0;cursor:pointer}
+footer li:hover{color:var(--gold)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:14px}
+.foot-bottom b{color:#fff}
+/* Editor */
+.modal{position:fixed;inset:0;background:rgba(7,32,24,.72);backdrop-filter:blur(6px);z-index:100;display:none;overflow:auto;padding:22px}
+.modal.open{display:block}
+.editor{background:#fff;border-radius:24px;max-width:1080px;margin:0 auto;padding:28px;box-shadow:0 40px 90px rgba(0,0,0,.4)}
+.editor-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:22px}
+.editor-head h2{font-size:26px}.editor-head p{color:var(--muted);margin-top:4px}
+.close{background:#eef1ec;border:0;width:42px;height:42px;border-radius:50%;font-size:20px;cursor:pointer;flex:none}
+.editor-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px}
+.stage{background:repeating-conic-gradient(#eef1ec 0 25%,#e2e8e0 0 50%) 0 0/26px 26px;border-radius:16px;display:grid;place-items:center;padding:24px;min-height:340px}
+.stage canvas{max-width:100%;max-height:560px;border-radius:8px;box-shadow:0 18px 44px rgba(0,0,0,.28)}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:700;font-size:14px;margin-bottom:7px}
+.field input[type=text],.field textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;font-size:15px;outline:none}
+.field input:focus,.field textarea:focus{border-color:var(--green2)}
+.colors{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.colorbox{border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.colorbox input{width:100%;height:40px;border:0;background:none;cursor:pointer}
+.colorbox span{font-size:12px;font-weight:700;color:var(--muted)}
+.swatches{display:flex;gap:9px;flex-wrap:wrap;margin:6px 0 18px}
+.swatch{width:38px;height:38px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer}
+input[type=range]{width:100%;accent-color:var(--green2)}
+.editor-actions{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.editor-actions .btn{flex:1;justify-content:center;padding:15px}
+.toast{position:fixed;bottom:26px;left:50%;transform:translate(-50%,90px);background:var(--green);color:#fff;padding:15px 26px;border-radius:999px;font-weight:700;z-index:200;transition:.35s;box-shadow:0 18px 40px rgba(0,0,0,.3);max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+@media(max-width:900px){
+ .navlinks{display:none}
+ .hero-grid{grid-template-columns:1fr;padding:52px 0}
+ .hero-art{min-height:300px}
+ .fc1{right:auto;left:0;width:190px;height:190px}
+ .fc2{width:240px;height:135px;top:90px}
+ .fc3{display:none}
+ .editor-grid{grid-template-columns:1fr}
+ .about-grid{grid-template-columns:1fr}
+ .foot-grid{grid-template-columns:1fr}
+ section{padding:52px 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#">
+   <span class="logo-mark">F</span>
+   <span><b>Faizan <span>Templates</span></b><small>Digital Templates &amp; Resources</small></span>
+  </a>
+  <nav class="navlinks">
+   <a href="#categories">Categories</a>
+   <a href="#templates">Templates</a>
+   <a href="#how">How it works</a>
+   <a href="#pricing">Pricing</a>
+   <a href="#about">About</a>
+  </nav>
+  <a class="btn gold" href="#templates">Browse Templates</a>
+ </div>
+</header>
+
+<div class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="badge">✦ Premium Digital Templates &amp; Resources</span>
+   <h1>Designs that make your brand look <em>professional</em></h1>
+   <p>Instagram posts, YouTube thumbnails, business flyers, restaurant menus, presentations, resumes and social media kits — pick a template, change the text and colors, and download your design in seconds. No design skills needed.</p>
+   <div class="hero-cta">
+    <a class="btn gold" href="#templates">Explore Templates →</a>
+    <a class="btn ghost" href="#how">How it works</a>
+   </div>
+   <div class="stats">
+    <div><b id="statTpl">28</b><span>Ready templates</span></div>
+    <div><b>7</b><span>Categories</span></div>
+    <div><b>100%</b><span>Free to customize</span></div>
+    <div><b>PNG</b><span>Instant download</span></div>
+   </div>
+  </div>
+  <div class="hero-art" id="heroArt"></div>
+ </div>
+</div>
+
+<div class="owner-strip">
+ <div class="wrap">
+  <div><b>Founder &amp; Owner: Faizan <span>Hashmi</span></b><small>Faizan Templates — built for creators, businesses and students everywhere.</small></div>
+  <a class="btn" href="#about">Meet the Founder</a>
+ </div>
+</div>
+
+<section id="categories">
+ <div class="wrap">
+  <div class="sec-head"><h2>Browse by category</h2><p>Every template is made inside this website. Click a category, customize the words and colors, and download a ready-to-use PNG.</p></div>
+  <div class="cat-grid" id="catGrid"></div>
+ </div>
+</section>
+
+<section id="templates" style="padding-top:10px">
+ <div class="wrap">
+  <div class="sec-head"><h2>Template gallery</h2><p>Search or filter by category. Click <b>Customize</b> on any design to make it yours.</p></div>
+  <div class="toolbar">
+   <div class="search">🔍 <input id="search" type="text" placeholder="Search templates… e.g. sale, food, resume"></div>
+  </div>
+  <div class="chips" id="chips" style="margin-bottom:26px"></div>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<section class="how" id="how">
+ <div class="wrap">
+  <div class="sec-head"><h2>How it works</h2><p>From template to finished design in under a minute.</p></div>
+  <div class="steps">
+   <div class="step"><div class="n">1</div><h3>Pick a template</h3><p>Choose from Instagram posts, thumbnails, flyers, menus, presentations, resumes and social media kits.</p></div>
+   <div class="step"><div class="n">2</div><h3>Make it yours</h3><p>Change the headline, text and brand name. Pick your own colors or use a ready color palette.</p></div>
+   <div class="step"><div class="n">3</div><h3>Download PNG</h3><p>Download a high-quality PNG in the correct size for Instagram, YouTube, print or presentation.</p></div>
+   <div class="step"><div class="n">4</div><h3>Post &amp; grow</h3><p>Publish your design, look professional, and win more customers, viewers and followers.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="pricing">
+ <div class="wrap">
+  <div class="sec-head"><h2>Simple pricing</h2><p>Start free. Premium template packs are coming for businesses that want a complete branded set.</p></div>
+  <div class="pricing">
+   <div class="plan">
+    <h3>Free</h3>
+    <div class="amount">Rs 0 <small>/ forever</small></div>
+    <ul>
+     <li>All free templates in the gallery</li>
+     <li>Customize text &amp; colors online</li>
+     <li>High-quality PNG download</li>
+     <li>No account needed</li>
+    </ul>
+    <a class="btn ghost" href="#templates">Use Free Templates</a>
+   </div>
+   <div class="plan featured">
+    <span class="tag">MOST POPULAR</span>
+    <h3>Premium Pack</h3>
+    <div class="amount">Rs 499 <small>/ pack</small></div>
+    <ul>
+     <li>Complete branded template bundle</li>
+     <li>Instagram + flyer + menu matching set</li>
+     <li>Premium color palettes</li>
+     <li>Priority new designs</li>
+    </ul>
+    <button class="btn gold" onclick="premiumSoon()">Get Premium Pack</button>
+   </div>
+   <div class="plan">
+    <h3>Business Bundle</h3>
+    <div class="amount">Rs 1,499 <small>/ bundle</small></div>
+    <ul>
+     <li>Everything in Premium Pack</li>
+     <li>All 7 categories included</li>
+     <li>Monthly new template drops</li>
+     <li>Best for shops &amp; restaurants</li>
+    </ul>
+    <button class="btn ghost" onclick="premiumSoon()">Get Business Bundle</button>
+   </div>
+  </div>
+  <div class="note"><b>Honest note:</b> Premium payment is not active yet, so no money can be taken on this website right now. All templates in the gallery above are free to customize and download today. Premium packs will open soon — earning from template sales will start only when payment is properly connected.</div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap about-grid">
+  <div class="avatar">FH</div>
+  <div>
+   <h2>Faizan <span>Hashmi</span></h2>
+   <div class="role">Founder &amp; Owner — Faizan Templates</div>
+   <p>Faizan Templates is a digital templates and resources website created and owned by Faizan Hashmi. The mission is simple: help creators, small businesses, restaurants and students look professional online without hiring an expensive designer. Pick a design, make it yours, download it, and grow.</p>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="foot-grid">
+   <div>
+    <div class="logo" style="margin-bottom:16px"><span class="logo-mark">F</span><span><b style="color:#fff">Faizan <span style="color:var(--gold)">Templates</span></b><small style="color:#8fb3a2">Digital Templates &amp; Resources</small></span></div>
+    <p style="line-height:1.7;max-width:380px">Premium templates for Instagram, YouTube, business, restaurants, presentations, resumes and social media — customize online, download instantly.</p>
+   </div>
+   <div><h4>Categories</h4><ul id="footCats"></ul></div>
+   <div><h4>Quick Links</h4><ul>
+    <li onclick="go('#templates')">Template Gallery</li>
+    <li onclick="go('#how')">How It Works</li>
+    <li onclick="go('#pricing')">Pricing</li>
+    <li onclick="go('#about')">About the Founder</li>
+   </ul></div>
+  </div>
+  <div class="foot-bottom">
+   <span>© 2027 Faizan Templates. All rights reserved.</span>
+   <span>Founder &amp; Owner: <b>Faizan Hashmi</b></span>
+  </div>
+ </div>
+</footer>
+
+<div class="modal" id="modal">
+ <div class="editor">
+  <div class="editor-head">
+   <div><h2 id="edTitle">Customize Template</h2><p id="edSub"></p></div>
+   <button class="close" onclick="closeEditor()">✕</button>
+  </div>
+  <div class="editor-grid">
+   <div class="stage"><canvas id="stage"></canvas></div>
+   <div>
+    <div class="field"><label>Headline</label><input type="text" id="fTitle" maxlength="60"></div>
+    <div class="field"><label>Subtitle / details</label><textarea id="fSub" rows="2" maxlength="140"></textarea></div>
+    <div class="field"><label>Brand / your name</label><input type="text" id="fBrand" maxlength="40"></div>
+    <div class="field"><label>Colors</label>
+     <div class="colors">
+      <div class="colorbox"><input type="color" id="cBg"><span>Background</span></div>
+      <div class="colorbox"><input type="color" id="cAccent"><span>Accent</span></div>
+      <div class="colorbox"><input type="color" id="cText"><span>Text</span></div>
+     </div>
+    </div>
+    <div class="field"><label>Ready palettes</label><div class="swatches" id="swatches"></div></div>
+    <div class="field"><label>Headline size</label><input type="range" id="fSize" min="70" max="140" value="100"></div>
+    <div class="editor-actions">
+     <button class="btn gold" onclick="downloadPNG()">⬇ Download PNG</button>
+     <button class="btn ghost" onclick="randomPalette()">🎲 Surprise Colors</button>
+    </div>
+    <p style="color:var(--muted);font-size:13px;margin-top:14px;line-height:1.6" id="edSize"></p>
+   </div>
+  </div>
+ </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const CATS=[
+ {id:'instagram',name:'Instagram Posts',icon:'📸',w:1080,h:1080,size:'1080 × 1080'},
+ {id:'youtube',name:'YouTube Thumbnails',icon:'▶️',w:1280,h:720,size:'1280 × 720'},
+ {id:'flyer',name:'Business Flyers',icon:'📄',w:1240,h:1754,size:'A4 · 1240 × 1754'},
+ {id:'menu',name:'Restaurant Menus',icon:'🍽️',w:1240,h:1754,size:'A4 · 1240 × 1754'},
+ {id:'presentation',name:'Presentations',icon:'📊',w:1920,h:1080,size:'1920 × 1080'},
+ {id:'resume',name:'Resume Templates',icon:'💼',w:1240,h:1754,size:'A4 · 1240 × 1754'},
+ {id:'social',name:'Social Media Kits',icon:'🎨',w:1080,h:1350,size:'1080 × 1350'}
+];
+const PALETTES=[
+ ['#0b3d2e','#f5c542','#ffffff'],['#111827','#f59e0b','#ffffff'],['#7c2d12','#fbbf24','#fff7ed'],
+ ['#1e3a8a','#38bdf8','#ffffff'],['#581c87','#f472b6','#ffffff'],['#831843','#fda4af','#ffffff'],
+ ['#f8fafc','#0f6b4a','#14201a'],['#fff7ed','#ea580c','#431407'],['#0f172a','#22c55e','#f0fdf4'],
+ ['#fefce8','#ca8a04','#422006']
+];
+function T(cat,name,title,sub,brand,pal,style,premium){return{cat,name,title,sub,brand,pal,style,premium:!!premium}}
+const TEMPLATES=[
+ T('instagram','Grand Sale Post','GRAND SALE','Up to 50% OFF — this weekend only!','Your Shop Name',0,'burst'),
+ T('instagram','New Arrival','NEW ARRIVAL','Fresh collection just landed. Shop now!','Your Brand',5,'circle'),
+ T('instagram','Motivational Quote','Dream Big. Work Hard.','Success starts with one small step every day.','@yourpage',3,'minimal'),
+ T('instagram','Food Promo','TASTY & FRESH','Hot, fresh and made with love. Order today!','Your Restaurant',2,'burst',1),
+ T('youtube','Viral Facts Thumbnail','10 FACTS!','You never knew these existed','Your Channel',1,'burst'),
+ T('youtube','How To Tutorial','HOW TO START','Step by step beginner guide','Your Channel',3,'split'),
+ T('youtube','Challenge Video','24 HOUR CHALLENGE','Can I survive the whole day?','Your Channel',4,'circle',1),
+ T('youtube','Business Tips','EARN ONLINE','5 proven ways that actually work','Your Channel',8,'split'),
+ T('flyer','Shop Opening Flyer','GRAND OPENING','Visit us today — special opening offers for everyone!','Your Business',0,'classic'),
+ T('flyer','Coaching Academy','ADMISSIONS OPEN','New session starting soon. Limited seats!','Your Academy',3,'classic'),
+ T('flyer','Salon Offer','BEAUTY OFFER','Flat 30% off on all services this month','Your Salon',5,'circle',1),
+ T('flyer','Real Estate Flyer','DREAM HOME','Beautiful homes at the best locations. Call now!','Your Agency',1,'split'),
+ T('menu','Classic Restaurant Menu','OUR MENU','Biryani · Karahi · BBQ · Fast Food · Desserts','Your Restaurant',2,'menu'),
+ T('menu','Cafe Menu','CAFE MENU','Coffee · Tea · Sandwiches · Cakes · Shakes','Your Cafe',7,'menu'),
+ T('menu','Fast Food Menu','FAST FOOD','Burgers · Pizza · Fries · Wings · Drinks','Your Food Point',1,'menu',1),
+ T('menu','Desi Food Menu','DESI SPECIAL','Daal · Sabzi · Roti · Lassi — ghar jaisa khana','Your Dhaba',0,'menu'),
+ T('presentation','Business Pitch','Business Pitch 2027','Our plan, our market, our future','Your Company',3,'split'),
+ T('presentation','School Project','My School Project','A presentation by our class team','Your Name',6,'minimal'),
+ T('presentation','Marketing Plan','Marketing Strategy','Grow your brand step by step','Your Brand',4,'circle',1),
+ T('presentation','Tech Talk','Future of AI','How technology is changing the world','Your Name',8,'split'),
+ T('resume','Modern Resume','Your Name','Web Designer · Creative · Hardworking','your@email.com',6,'resume'),
+ T('resume','Professional CV','Your Name','Marketing Executive · 3 Years Experience','your@email.com',3,'resume'),
+ T('resume','Fresh Graduate CV','Your Name','Fresh Graduate · Fast Learner · Team Player','your@email.com',0,'resume',1),
+ T('resume','Designer Portfolio CV','Your Name','Graphic Designer · Canva Expert','your@email.com',5,'resume'),
+ T('social','Eid Greeting Kit','Eid Mubarak','May your home fill with happiness and blessings','Your Brand',0,'circle'),
+ T('social','New Year Kit','Happy New Year 2027','New year, new goals, new success','Your Brand',1,'burst'),
+ T('social','Thank You Kit','THANK YOU','For 10,000 followers — you are amazing!','@yourpage',4,'minimal',1),
+ T('social','Jummah Mubarak Kit','Jummah Mubarak','May Allah bless you and your family','Your Page',8,'circle')
+];
+let activeCat='all', current=null;
+
+function catOf(id){return CATS.find(c=>c.id===id)}
+function wrapText(ctx,text,x,y,maxW,lineH,maxLines){
+ const words=text.split(' ');let line='',lines=[];
+ for(const w of words){const test=line?line+' '+w:w;
+  if(ctx.measureText(test).width>maxW&&line){lines.push(line);line=w}else line=test}
+ if(line)lines.push(line);
+ lines=lines.slice(0,maxLines||4);
+ lines.forEach((l,i)=>ctx.fillText(l,x,y+i*lineH));
+ return lines.length;
+}
+function draw(ctx,W,H,t,opts){
+ opts=opts||{};
+ const bg=opts.bg||PALETTES[t.pal][0],ac=opts.accent||PALETTES[t.pal][1],tx=opts.text||PALETTES[t.pal][2];
+ const title=opts.title!==undefined?opts.title:t.title;
+ const sub=opts.sub!==undefined?opts.sub:t.sub;
+ const brand=opts.brand!==undefined?opts.brand:t.brand;
+ const scale=(opts.size||100)/100;
+ const u=Math.min(W,H)/100;
+ ctx.clearRect(0,0,W,H);
+ ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+ // decorative shapes by style
+ ctx.save();
+ if(t.style==='burst'){
+  ctx.fillStyle=ac;ctx.globalAlpha=.16;
+  for(let i=0;i<14;i++){ctx.beginPath();ctx.moveTo(W/2,H/2);
+   const a=i/14*Math.PI*2;ctx.arc(W/2,H/2,Math.max(W,H),a,a+.16);ctx.fill()}
+  ctx.globalAlpha=1;
+  ctx.fillStyle=ac;ctx.beginPath();ctx.arc(W*.86,H*.14,u*13,0,7);ctx.fill();
+  ctx.fillStyle=bg;ctx.font='900 '+(u*6)+'px Arial';ctx.textAlign='center';
+  ctx.fillText('★',W*.86,H*.14+u*2.1);
+ }else if(t.style==='circle'){
+  ctx.fillStyle=ac;ctx.globalAlpha=.85;
+  ctx.beginPath();ctx.arc(W*.92,H*.06,u*26,0,7);ctx.fill();
+  ctx.globalAlpha=.35;ctx.beginPath();ctx.arc(W*.04,H*.96,u*30,0,7);ctx.fill();
+  ctx.globalAlpha=1;
+ }else if(t.style==='split'){
+  ctx.fillStyle=ac;ctx.beginPath();ctx.moveTo(W*.58,0);ctx.lineTo(W,0);ctx.lineTo(W,H);ctx.lineTo(W*.42,H);ctx.closePath();ctx.fill();
+  ctx.fillStyle=bg;ctx.globalAlpha=.25;ctx.beginPath();ctx.arc(W*.82,H*.5,u*17,0,7);ctx.fill();ctx.globalAlpha=1;
+ }else if(t.style==='minimal'){
+  ctx.strokeStyle=ac;ctx.lineWidth=u*.7;ctx.strokeRect(u*5,u*5,W-u*10,H-u*10);
+  ctx.fillStyle=ac;ctx.fillRect(W/2-u*9,H*.2,u*18,u*1.1);
+ }else{ // classic / menu / resume
+  ctx.fillStyle=ac;ctx.fillRect(0,0,W,u*3.2);ctx.fillRect(0,H-u*3.2,W,u*3.2);
+  ctx.globalAlpha=.14;ctx.fillStyle=ac;
+  ctx.beginPath();ctx.arc(W,H*.1,u*24,0,7);ctx.fill();
+  ctx.beginPath();ctx.arc(0,H*.92,u*24,0,7);ctx.fill();ctx.globalAlpha=1;
+ }
+ ctx.restore();
+
+ const leftAlign=(t.style==='split'||t.style==='resume');
+ const cx=leftAlign?W*.08:W/2;
+ ctx.textAlign=leftAlign?'left':'center';
+ ctx.fillStyle=ac;
+ ctx.font='800 '+(u*3.4)+'px Arial';
+ const catName=catOf(t.cat).name.toUpperCase();
+ ctx.fillText('✦ '+catName+' ✦',cx,H*.16);
+
+ ctx.fillStyle=tx;
+ let fs=u*10.5*scale;
+ if(t.cat==='youtube')fs=u*13*scale;
+ if(t.cat==='resume')fs=u*8.5*scale;
+ ctx.font='900 '+fs+'px Arial';
+ const maxW=leftAlign?W*.52:W*.84;
+ while(ctx.measureText(title).width>maxW&&fs>u*4){fs*=.92;ctx.font='900 '+fs+'px Arial'}
+ const titleY=t.style==='menu'||t.style==='resume'?H*.30:H*.44;
+ const used=wrapText(ctx,title,cx,titleY,maxW,fs*1.12,3);
+
+ ctx.fillStyle=ac;
+ const lineY=titleY+used*fs*1.12+u*2;
+ ctx.fillRect(leftAlign?cx:cx-u*11,lineY,u*22,u*1.2);
+
+ ctx.fillStyle=tx;ctx.globalAlpha=.92;
+ ctx.font='500 '+(u*4.4)+'px Arial';
+ wrapText(ctx,sub,cx,lineY+u*8.5,leftAlign?W*.5:W*.8,u*6.4,4);
+ ctx.globalAlpha=1;
+
+ if(t.style==='menu'){
+  const items=['Special Item ........ Rs 499','Family Deal ........ Rs 1,299','Chef Special ........ Rs 799','Sweet Dish ........ Rs 249'];
+  ctx.font='600 '+(u*4.2)+'px Arial';ctx.fillStyle=tx;
+  items.forEach((it,i)=>ctx.fillText(it,W/2,H*.60+i*u*7.5));
+ }
+ if(t.style==='resume'){
+  const rows=['EXPERIENCE','• Worked with a professional team','• Delivered projects on time','SKILLS','• Communication · Computer · Design'];
+  ctx.textAlign='left';ctx.fillStyle=tx;
+  rows.forEach((r,i)=>{ctx.font=(i===0||i===3?'900 ':'500 ')+(u*4)+'px Arial';
+   ctx.fillStyle=(i===0||i===3)?ac:tx;ctx.fillText(r,W*.08,H*.60+i*u*7)});
+ }
+ // brand pill
+ ctx.font='800 '+(u*4.2)+'px Arial';
+ const bw=ctx.measureText(brand).width+u*10;
+ const bx=leftAlign?cx:W/2-bw/2, by=H*.885;
+ ctx.fillStyle=ac;
+ ctx.beginPath();ctx.roundRect(bx,by,bw,u*8,u*4);ctx.fill();
+ ctx.fillStyle=bg;ctx.textAlign='center';
+ ctx.fillText(brand,bx+bw/2,by+u*5.5);
+}
+
+function renderCats(){
+ document.getElementById('catGrid').innerHTML=CATS.map(c=>{
+  const n=TEMPLATES.filter(t=>t.cat===c.id).length;
+  return `<button class="cat" onclick="setCat('${c.id}',true)"><span class="ic">${c.icon}</span><b>${c.name}</b><span>${n} templates · ${c.size}</span></button>`;
+ }).join('');
+ document.getElementById('footCats').innerHTML=CATS.map(c=>`<li onclick="setCat('${c.id}',true)">${c.name}</li>`).join('');
+ document.getElementById('chips').innerHTML=
+  `<button class="chip ${activeCat==='all'?'active':''}" onclick="setCat('all')">All Templates</button>`+
+  CATS.map(c=>`<button class="chip ${activeCat===c.id?'active':''}" onclick="setCat('${c.id}')">${c.icon} ${c.name}</button>`).join('');
+}
+function setCat(id,scroll){activeCat=id;renderCats();renderGrid();
+ if(scroll)document.getElementById('templates').scrollIntoView({behavior:'smooth'})}
+function renderGrid(){
+ const q=document.getElementById('search').value.trim().toLowerCase();
+ const list=TEMPLATES.filter(t=>(activeCat==='all'||t.cat===activeCat)&&
+  (!q||(t.name+' '+t.title+' '+t.sub+' '+catOf(t.cat).name).toLowerCase().includes(q)));
+ const grid=document.getElementById('grid');
+ if(!list.length){grid.innerHTML='<div class="empty">No template found. Try another word or category.</div>';return}
+ grid.innerHTML=list.map(t=>{
+  const i=TEMPLATES.indexOf(t);
+  return `<div class="tpl"><div class="prev"><canvas data-i="${i}"></canvas></div>
+   <div class="meta"><h3>${t.name}</h3>
+   <div class="sub"><span>${catOf(t.cat).name} · ${catOf(t.cat).size}</span>
+   <span class="price ${t.premium?'prem':''}">${t.premium?'★ Premium':'FREE'}</span></div>
+   <button class="btn" onclick="openEditor(${i})">✏️ Customize &amp; Download</button></div></div>`;
+ }).join('');
+ grid.querySelectorAll('canvas').forEach(cv=>{
+  const t=TEMPLATES[+cv.dataset.i],c=catOf(t.cat);
+  const s=420/Math.max(c.w,c.h);
+  cv.width=Math.round(c.w*s);cv.height=Math.round(c.h*s);
+  draw(cv.getContext('2d'),cv.width,cv.height,t);
+ });
+}
+function heroArt(){
+ const picks=[0,4,8],cls=['fc1','fc2','fc3'];
+ document.getElementById('heroArt').innerHTML=picks.map((p,i)=>
+  `<div class="float-card ${cls[i]}"><canvas data-p="${p}"></canvas></div>`).join('');
+ document.querySelectorAll('#heroArt canvas').forEach(cv=>{
+  const t=TEMPLATES[+cv.dataset.p],c=catOf(t.cat);
+  cv.width=500;cv.height=Math.round(500*c.h/c.w);
+  draw(cv.getContext('2d'),cv.width,cv.height,t);
+ });
+}
+/* Editor */
+function openEditor(i){
+ current=TEMPLATES[i];
+ const c=catOf(current.cat);
+ document.getElementById('edTitle').textContent=current.name;
+ document.getElementById('edSub').textContent=c.name+' · '+c.size+' · '+(current.premium?'Premium design — free to try today':'Free template');
+ document.getElementById('edSize').textContent='Download size: '+c.size+' PNG. Perfect for '+(current.cat==='youtube'?'YouTube upload':current.cat==='instagram'||current.cat==='social'?'posting online':'printing and sharing')+'.';
+ document.getElementById('fTitle').value=current.title;
+ document.getElementById('fSub').value=current.sub;
+ document.getElementById('fBrand').value=current.brand;
+ document.getElementById('fSize').value=100;
+ const p=PALETTES[current.pal];
+ document.getElementById('cBg').value=p[0];
+ document.getElementById('cAccent').value=p[1];
+ document.getElementById('cText').value=p[2];
+ document.getElementById('swatches').innerHTML=PALETTES.map((p,j)=>
+  `<button class="swatch" title="Palette ${j+1}" style="background:linear-gradient(135deg,${p[0]} 55%,${p[1]} 55%)" onclick="applyPalette(${j})"></button>`).join('');
+ document.getElementById('modal').classList.add('open');
+ document.body.style.overflow='hidden';
+ updateStage();
+}
+function closeEditor(){document.getElementById('modal').classList.remove('open');document.body.style.overflow=''}
+function opts(){return{title:document.getElementById('fTitle').value||current.title,
+ sub:document.getElementById('fSub').value,brand:document.getElementById('fBrand').value||'Your Brand',
+ bg:document.getElementById('cBg').value,accent:document.getElementById('cAccent').value,
+ text:document.getElementById('cText').value,size:+document.getElementById('fSize').value}}
+function updateStage(){
+ if(!current)return;
+ const c=catOf(current.cat),cv=document.getElementById('stage');
+ const s=760/Math.max(c.w,c.h);
+ cv.width=Math.round(c.w*s);cv.height=Math.round(c.h*s);
+ draw(cv.getContext('2d'),cv.width,cv.height,current,opts());
+}
+function applyPalette(j){const p=PALETTES[j];
+ document.getElementById('cBg').value=p[0];document.getElementById('cAccent').value=p[1];
+ document.getElementById('cText').value=p[2];updateStage()}
+function randomPalette(){applyPalette(Math.floor(Math.random()*PALETTES.length));toast('New colors applied 🎨')}
+function downloadPNG(){
+ const c=catOf(current.cat);
+ const cv=document.createElement('canvas');cv.width=c.w;cv.height=c.h;
+ draw(cv.getContext('2d'),c.w,c.h,current,opts());
+ const a=document.createElement('a');
+ a.download=current.name.toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-faizan-templates.png';
+ a.href=cv.toDataURL('image/png');a.click();
+ toast('✅ Your design is downloading — '+c.size+' PNG');
+}
+function premiumSoon(){toast('Premium packs are coming soon. Payment is not active yet — all gallery templates are free today.')}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');
+ clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),3800)}
+function go(sel){document.querySelector(sel).scrollIntoView({behavior:'smooth'})}
+['fTitle','fSub','fBrand','cBg','cAccent','cText','fSize'].forEach(id=>
+ document.addEventListener('input',e=>{if(e.target.id===id)updateStage()}));
+document.getElementById('search').addEventListener('input',renderGrid);
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeEditor()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeEditor()});
+document.getElementById('statTpl').textContent=TEMPLATES.length;
+renderCats();renderGrid();heroArt();
+</script>
+</body>
+</html>
